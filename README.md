@@ -12,7 +12,7 @@ I am a versatile full-stack engineer with deep expertise across both modern fron
 Across startups, contract projects, and technical leadership roles (including CTO), I bridge the gap between polished user interfaces and low-latency backend engines.
 
 * 🌐 **Full-Stack Capability:** End-to-end product delivery—from responsive, interactive frontends (React, Next.js, TypeScript) to production-ready server APIs and deployment pipelines.
-* 🛠️ **Core Technologies:** Go (Golang), Node.js / TypeScript, React, Next.js, Python, C#, PostgreSQL, Redis, Docker, and Hetzner / AWS cloud platforms.
+* 🛠️ **Core Technologies:** Go (Golang), Node.js / TypeScript, React, Next.js, Python, C#, PostgreSQL, MongoDB, Redis, Docker, and Hetzner / AWS cloud platforms.
 * 💡 **Engineering Approach:** Performance-driven, pragmatic architecture focused on modular monoliths, clean UI integration, efficient caching, and resilient system design.
 
 ---
