@@ -13,7 +13,7 @@ Across startups, contract projects, and technical leadership roles (including CT
 
 * 🌐 **Full-Stack Capability:** End-to-end product delivery—from responsive, interactive frontends (React, Next.js, TypeScript) to production-ready server APIs and deployment pipelines.
 * 🛠️ **Core Technologies:** Go (Golang), Node.js / TypeScript, React, Next.js, Python, C#, PostgreSQL, MongoDB, Redis, Docker, and Hetzner / AWS cloud platforms.
-* 💡 **Engineering Approach:** Performance-driven, pragmatic architecture focused on modular monoliths, clean UI integration, efficient caching, and resilient system design.
+* 💡 **Engineering Approach:** Performance-driven, clean UI integration, efficient caching, and resilient system design.
 
 ---
 
